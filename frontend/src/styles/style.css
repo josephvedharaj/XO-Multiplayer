@@ -1,0 +1,165 @@
+body {
+    height: 100dvh;
+    width: 100dvw;
+    background-color: rgb(31, 34, 30);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    font-family: Arial;
+    font-size: min(4dvh, 4dvw);
+    text-align: center;
+    overflow-x: hidden;
+    user-select: none;
+    padding-top: min(3dvh, 3dvw);
+    padding-bottom: min(3dvh, 3dvw);
+}
+
+button {
+    cursor: pointer;
+}
+
+#board_container, #auth_block, #lauth_block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: min(70dvh, 70dvw);
+}
+
+#auth_block, #lauth_block {
+    background-color: rgb(29, 46, 33);
+    padding: min(7dvh, 7dvw);
+    border-style: solid;
+    border-radius: min(2dvh, 2dvw);
+    border-width: min(0.2dvh, 0.2dvw);
+    min-width: 40dvw;
+}
+
+#auth_block input, #auth_block button , #lauth_block input, #lauth_block button {
+    font-size: min(4dvh, 4dvw);
+    padding: min(1dvh, 1dvw) min(5dvh, 5dvw);
+    border-radius: min(3dvh, 3dvw);
+    box-shadow: inset 3px 3px 3px rgba(0, 0, 0, 0.2);
+}
+
+#auth_block div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1dvw;
+}
+
+#auth_block button, #lauth_block button {
+    border-radius: 20px;
+    background-color: rgb(6, 121, 12);
+    color: white;
+}
+
+#wrong_page {
+    font-size: min(2.5dvh, 2.5dvw);
+}
+
+#board {
+    height: min(65dvh, 65dvw);
+    width: min(65dvh, 65dvw);
+    padding: min(1dvh, 1dvw);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: min(1dvw, 1dvh);
+    background-color: rgb(23, 51, 2);
+    border-width: 1px;
+    border-style: outset;
+    border-color: black;
+}
+
+#board button {
+    padding: 0px;
+    height: min(20dvh, 20dvw);
+    width: min(20dvh, 20dvw);
+    margin: 0;
+    font-size: min(11dvh, 11dvw);
+    border-style: inset;
+    background-color: rgb(251, 255, 248);
+    color: rgb(4, 41, 6);
+}
+
+#board button:disabled {
+    background-color: rgba(252, 252, 252, 0.9);
+}
+
+#home {
+    height: 100dvh;
+    width: 100dvw;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    box-shadow: inset 3px 3px 3px rgba(0, 0, 0, 0.2);
+}
+
+#home h2 {
+    background-color: rgb(29, 46, 33);
+    padding: 4dvh;
+    margin: 0;
+    box-shadow: inset 3px 3px 3px rgba(0, 0, 0, 0.2);
+}
+
+#points {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    align-content: center;
+    background-color: aliceblue;
+}
+
+#points div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    height: 100%;
+    width: 100%;
+    padding: min(3dvh, 3dvw);
+    box-shadow: inset 3px 3px 3px rgba(0, 0, 0, 0.2);
+}
+
+#wins {
+    background-color: green;
+}
+
+#draws {
+    background-color: grey;
+}
+
+#loses {
+    background-color: red;
+}
+
+#play {
+    font-size: min(4dvh, 4dvw);
+    margin: 5dvh;
+    padding: min(2dvh, 2dvw) min(7dvh, 7dvw);
+    border-radius: min(3dvh, 3dvw);
+    background-color: rgb(6, 121, 12);
+    box-shadow: inset 3px 3px 3px rgba(0, 0, 0, 0.2);
+    color: white;
+    transition: all 0.15s;
+    border-style: solid;
+}
+
+#logout {
+    font-size: min(2.5dvh, 2.5dvw);
+    padding: min(1.7dvh, 1.7dvw) min(5dvh, 5dvw);
+    border-radius: min(2.7dvh, 2.7dvw);
+    background-color: rgb(100, 0, 0);
+    color: white;
+    box-shadow: inset 3px 3px 3px rgba(0, 0, 0, 0.2);
+    transition: all 0.15s;
+    border-style: solid;
+}
+
+#play:hover, #logout:hover{
+    box-shadow: inset 3px 3px 3px rgba(255, 255, 255, 0.2);
+    scale: 1.05;
+}
